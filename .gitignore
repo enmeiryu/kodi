@@ -1,0 +1,11 @@
+.env
+.venv/
+*.log
+kodi_media.xlsx
+movies.xlsx
+movies.csv
+tv.xlsx
+tv.csv
+updates.csv
+__pycache__/
+test_tmp/
